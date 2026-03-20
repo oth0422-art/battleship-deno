@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket Battleship Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <h1>Battleship Game</h1>
+    <div id="legend">
+        <h2>Colormeaning</h2>
+        <div>
+            <div class="example ship"></div> <span><span class="invisspan">:</span> Gray: Your ships</span>
+        </div>
+        <div>
+            <div class="example hit"></div> <span><span class="invisspan">:</span> Red: Hit</span>
+        </div>
+        <div>
+            <div class="example miss"></div> <span><span class="invisspan">:</span> Blue: Miss</span>
+        </div>
+    </div>
+    <div id="status">Connecting...</div>
+    <div id="gameArea" style="display: none;">
+        <div id="boards">
+            <div>
+                <h2>Your Board</h2>
+                <div id="myBoard" class="board"></div>
+            </div>
+            <div>
+                <h2>Enemy Board</h2>
+                <div id="enemyBoard" class="board"></div>
+            </div>
+        </div>
+        <div id="controls">
+            <div id="shipPlacement" style="display: none;">
+                <h3>Place your ships</h3>
+                <p>Ship to place: <span id="currentShip">Carrier (4 cells)</span></p>
+                <label>
+                    <input type="radio" name="direction" value="horizontal" checked> Horizontal
+                    <input type="radio" name="direction" value="vertical"> Vertical
+                </label>
+                <p id="rotationHint" style="font-size: 11px; color: #90EE90; margin: 3px 0;">Press Arrow Keys to rotate carrier</p>
+                <button id="undoPlacement">Undo Last Ship</button>
+                <button id="donePlacing">Done Placing Ships</button>
+            </div>
+            <div id="gameControls" style="display: none;">
+                <h3>Carrier</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
